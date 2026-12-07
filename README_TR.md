@@ -1,4 +1,4 @@
-> Kaynak revizyonu 0.22.0: CVE-2026-117348 kaynak geri uyarlaması dahil. Çalışan VPS binary’siyle eşleşme henüz doğrulanmadı. `release.json`, ilk 0.3.0 genesis paketinin tarihsel metadatasıdır; güncel kaynak bilgisi `SOURCE-REVISION.json` dosyasındadır.
+> Kaynak revizyonu 0.22.1: CVE-2026-117348 kaynak geri uyarlaması dahil. Çalışan VPS binary’siyle eşleşme henüz doğrulanmadı. `release.json`, ilk 0.3.0 genesis paketinin tarihsel metadatasıdır; güncel kaynak bilgisi `SOURCE-REVISION.json` dosyasındadır.
 
 # AZMON 0.3.0 — Ana ağ kaynak yayını
 

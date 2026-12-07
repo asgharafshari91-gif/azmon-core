@@ -1,4 +1,4 @@
-> Source revision 0.22.0 includes the CVE-2026-117348 backport. Binding to the running VPS binaries is not yet verified. `release.json` retains the initial 0.3.0 genesis-package metadata; see `SOURCE-REVISION.json` for current source revision status.
+> Source revision 0.22.1 includes the CVE-2026-117348 backport. Binding to the running VPS binaries is not yet verified. `release.json` retains the initial 0.3.0 genesis-package metadata; see `SOURCE-REVISION.json` for current source revision status.
 
 # AZMON 0.3.0 — Mainnet source release
 

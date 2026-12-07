@@ -1,5 +1,5 @@
 {
-  "sourceRevision": "0.22.0",
+  "sourceRevision": "0.22.1",
   "protocolBaseRelease": "0.3.0",
   "baseCommit": "322968781e2fb5bd5d5b2d8e357c61ffb827df77",
   "securityBackport": {
@@ -21,5 +21,32 @@
   "runtimeBinding": "NOT_YET_VERIFIED",
   "consensusChanges": false,
   "binaryVersionBump": false,
-  "independentAudit": false
+  "independentAudit": false,
+  "additionalOfficialSourceFiles": {
+    "upstreamArchiveSHA256": "e7798e0693eb2dac4ebaf8ce761540882e3a1041259bb9083f484880eca20014",
+    "files": {
+      "core/src/minisketch/.gitignore": {
+        "sha256": "8fa7256fa6020eba10ef62e175d9f466ebd593798d47f832a6701ad81de05dc0",
+        "bytes": 448
+      },
+      "core/src/minisketch/.cirrus.yml": {
+        "sha256": "385ccfb493f557c11a06f7df2d292e14f3f92d06ca2b5ecc3cb7cb5115d7a3c7",
+        "bytes": 3617
+      },
+      "core/src/minisketch/tests/pyminisketch.py": {
+        "sha256": "d7c9ab512ce684aa5884d2527b42afea8a8a228b89bf7bdc2df368b363c5865d",
+        "bytes": 19731
+      },
+      "core/src/minisketch/src/test.cpp": {
+        "sha256": "53b29af7b8fc3a7f7a9f55b8a7bd11deec4265431b2a95522971a3b519050417",
+        "bytes": 14788
+      },
+      "core/src/ipc/libmultiprocess/ci/patches/spaceship.patch": {
+        "sha256": "96e10febddbc80b1ac2c9117bda0a36c088032f958e24d76abec692db1681883",
+        "bytes": 1245
+      }
+    },
+    "ownerVpsHashesMatched": "2026-12-07",
+    "scope": "Restores five official archive files omitted from the original public Git inventory; not a new consensus change or a source-to-binary proof."
+  }
 }

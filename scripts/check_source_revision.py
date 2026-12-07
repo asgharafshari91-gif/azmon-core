@@ -6,6 +6,9 @@ def main():
     manifest=json.loads((ROOT/'SOURCE-REVISION.json').read_text())
     for rel,item in manifest['securityBackport']['files'].items():
         assert hashlib.sha256((ROOT/rel).read_bytes()).hexdigest()==item['afterSHA256'], rel
+    vendor=manifest.get('additionalOfficialSourceFiles',{}).get('files',{})
+    for rel,item in vendor.items():
+        assert hashlib.sha256((ROOT/rel).read_bytes()).hexdigest()==item['sha256'], rel
     # Applying the reverse patch to a disposable copy must recover each exact pre-patch file.
     with tempfile.TemporaryDirectory() as d:
         copy=pathlib.Path(d)
@@ -14,5 +17,5 @@ def main():
         subprocess.run(['git','-C',str(copy),'apply','--reverse',str(ROOT/'security/duplicate-inv-30.5.patch')],check=True,capture_output=True)
         for rel,item in manifest['securityBackport']['files'].items():
             assert hashlib.sha256((copy/rel.removeprefix('core/')).read_bytes()).hexdigest()==item['beforeSHA256']
-    print(json.dumps({'status':'PASS','sourceRevision':manifest['sourceRevision'],'filesChecked':len(manifest['securityBackport']['files']),'runtimeBinding':'NOT_YET_VERIFIED','scope':'Source and reversible patch checks only; not native build, deployed binary or independent audit'},indent=2))
+    print(json.dumps({'status':'PASS','sourceRevision':manifest['sourceRevision'],'filesChecked':len(manifest['securityBackport']['files'])+len(vendor),'runtimeBinding':'NOT_YET_VERIFIED','scope':'Source and reversible patch checks only; not native build, deployed binary or independent audit'},indent=2))
 if __name__=='__main__':main()
