@@ -1,3 +1,5 @@
+> Kaynak revizyonu 0.22.0: CVE-2026-117348 kaynak geri uyarlaması dahil. Çalışan VPS binary’siyle eşleşme henüz doğrulanmadı. `release.json`, ilk 0.3.0 genesis paketinin tarihsel metadatasıdır; güncel kaynak bilgisi `SOURCE-REVISION.json` dosyasındadır.
+
 # AZMON 0.3.0 — Ana ağ kaynak yayını
 
 Bu paket AZMON ana ağı için ayrı genesis ve CPU başlangıç zorluğu içerir. Paket hazırlamak, halka açık ağı başlatmak değildir. Dağıtım durumu **MAINNET_PRELAUNCH_VALIDATION**: yeni sürüm VPS ve Mac üzerinde doğrulanmalı; ana ağ kimlik doğrulama/cihaz kayıtları, TLS madencilik uç noktası ve web Explorer bağlantısı tamamlanmalıdır. Canlı site bu adımlar tamamlanana kadar açılmış ana ağ gibi gösterilmemelidir.

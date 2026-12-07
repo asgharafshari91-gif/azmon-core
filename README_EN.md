@@ -1,3 +1,5 @@
+> Source revision 0.22.0 includes the CVE-2026-117348 backport. Binding to the running VPS binaries is not yet verified. `release.json` retains the initial 0.3.0 genesis-package metadata; see `SOURCE-REVISION.json` for current source revision status.
+
 # AZMON 0.3.0 — Mainnet source release
 
 This package prepares a distinct mainnet genesis and CPU-calibrated starting target. It does **not** certify or perform a public launch. Deployment stage: `MAINNET_PRELAUNCH_VALIDATION`. Do not relabel the existing development network as a launched mainnet.

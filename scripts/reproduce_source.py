@@ -22,6 +22,8 @@ with tempfile.TemporaryDirectory(prefix='azmon-reproduce-') as tmp:
  source=temp/'bitcoin-30.4'
  subprocess.run(['git','-C',str(source),'apply','--check',str(ROOT/'azmon.patch')],check=True)
  subprocess.run(['git','-C',str(source),'apply',str(ROOT/'azmon.patch')],check=True)
+ subprocess.run(['git','-C',str(source),'apply','--check',str(ROOT/'security/duplicate-inv-30.5.patch')],check=True)
+ subprocess.run(['git','-C',str(source),'apply',str(ROOT/'security/duplicate-inv-30.5.patch')],check=True)
  shutil.copytree(source,destination)
  print('AZMON source reproduced:',destination)
  print('Archive SHA-256 verified; this does not claim independent publisher PGP signature verification.')

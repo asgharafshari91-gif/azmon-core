@@ -1,3 +1,5 @@
+> Source revision 0.22.0 includes the CVE-2026-117348 backport. Binding to the running VPS binaries is not yet verified. `release.json` retains the initial 0.3.0 genesis-package metadata; see `SOURCE-REVISION.json` for current source revision status.
+
 # AZMON Core 0.3.0
 
 AZMON is a Bitcoin Core-based SHA-256d proof-of-work chain with an independent genesis. Core source and build/test scripts are published for inspection. This repository is not an exchange endorsement or an independent security audit.

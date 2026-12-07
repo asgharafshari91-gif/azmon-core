@@ -1,0 +1,25 @@
+{
+  "sourceRevision": "0.22.0",
+  "protocolBaseRelease": "0.3.0",
+  "baseCommit": "322968781e2fb5bd5d5b2d8e357c61ffb827df77",
+  "securityBackport": {
+    "id": "CVE-2026-117348",
+    "upstreamVersionContainingFix": "30.5",
+    "advisory": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
+    "pullRequest": "https://github.com/bitcoin/bitcoin/pull/36893",
+    "files": {
+      "core/src/net_processing.cpp": {
+        "beforeSHA256": "4b7bfa07c70d450a7d7a3973f1b6ae1a9d60fb43098afd3932c7448bf8267a63",
+        "afterSHA256": "f5f72dd3db41038e5c47e75f73600c7e4f3423d8f4be6eb4890d5a82acfd11a2"
+      },
+      "core/test/functional/p2p_tx_download.py": {
+        "beforeSHA256": "96c39fedf30c79a78412f1e5f108f2476e4d2fa3da9fde70e10b2eff5f28a1a8",
+        "afterSHA256": "f35e51c89fd99e23f26323de27b6a5f0966122e990e55da5d46b015e38490cb5"
+      }
+    }
+  },
+  "runtimeBinding": "NOT_YET_VERIFIED",
+  "consensusChanges": false,
+  "binaryVersionBump": false,
+  "independentAudit": false
+}
